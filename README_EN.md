@@ -30,7 +30,7 @@ This process is divided into three sequential phases, each with clear goals and 
    Explain professional terms in the material using everyday analogies. For example, compare "cognitive load" to "phone RAM" – when RAM is full, the phone lags; similarly, when the brain is filled with too much scattered information, it "lags."
 
 2. **Find the "North Star Thesis"**  
-   Summarize the core观点 in one sentence. For example, the core of *Thinking, Fast and Slow* is "Our brains have two thinking systems that often conflict."
+   Summarize the core point in one sentence. For example, the core of *Thinking, Fast and Slow* is "Our brains have two thinking systems that often conflict."
 
 3. **Draw a "Logic Map"**  
    Restore the author's thinking path: What phenomena did they observe? What causal relationships did they derive? What solutions did they ultimately propose?
@@ -40,7 +40,7 @@ This process is divided into three sequential phases, each with clear goals and 
 
 ### Expected Outcomes
 - A clear "knowledge framework diagram"
-- Several "plain language definitions" that can be脱口而出
+- Several "plain language definitions" that can be blurted out.
 - A "connection list" with existing knowledge
 
 ## 🔍 Phase 2: Real Problem Deep Analysis (Applying Knowledge to "Real Combat")
@@ -84,7 +84,7 @@ This process is divided into three sequential phases, each with clear goals and 
 
 ### Specific Steps
 1. **"Counter-Intuitive" Golden Quote Selection**  
-   Prioritize sentences that break your固有思维, such as "True freedom is not doing what you want, but not doing what you don't want."
+   Prioritize sentences that shatter your ingrained thinking patterns, such as "True freedom is not doing what you want, but not doing what you don't want."
 
 2. **"Three-Layer" Deep Analysis**  
    - **Breaking Point**: This sentence breaks the misconception that "freedom = doing as you please"  
